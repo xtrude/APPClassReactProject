@@ -1,0 +1,14 @@
+.footer {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* center the text */
+  padding: 10px 30px;
+  background-color: #051f0f;
+  color: #0b5330;
+}
+
+.footer p {
+  margin: 0;
+  text-align: center;
+}

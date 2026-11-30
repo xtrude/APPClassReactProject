@@ -1,0 +1,26 @@
+.navBar {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 40px;
+  background-color: rgba(8, 33, 13, 0.76);
+}
+
+.logo {
+  width: 100px;
+  height: 80px;
+}
+
+.topMenu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.links {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
